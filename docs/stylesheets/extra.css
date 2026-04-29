@@ -1,0 +1,77 @@
+:root {
+    --md-code-bg-color: #0b0f14;
+    --md-code-fg-color: #e6edf3;
+}
+
+/* keywords: def, class, return, async */
+.highlight .k,
+.highlight .kn {
+    color: #ff7b72;
+    font-weight: 500;
+}
+
+/* строки */
+.highlight .s,
+.highlight .s1,
+.highlight .s2 {
+    color: #a5d6ff;
+    font-style: italic;
+}
+
+/* декораторы */
+.highlight .nd {
+    color: #ffa657;
+}
+
+/* комментарии */
+.highlight .c,
+.highlight .c1 {
+    color: #8b949e;
+    font-style: italic;
+}
+
+/* функции и классы */
+.highlight .nf {
+    color: #d2a8ff;
+}
+
+.highlight .nc {
+    color: #7ee787;
+    font-weight: 600;
+}
+
+/* константы / True / False / None */
+.highlight .kc {
+    color: #79c0ff;
+}
+
+/* имена модулей (import ...) */
+.highlight .nn {
+    color: #58a6ff;
+    font-weight: 600;
+}
+
+/* переменные */
+.highlight .n {
+    color: #e6edf3;
+}
+
+/* числа */
+.highlight .m {
+    color: #f2cc60;
+}
+
+/* операторы */
+.highlight .o {
+    color: #ff7b72;
+}
+
+/* builtin (len, print, etc) */
+.highlight .nb {
+    color: #ffa657;
+}
+
+/* параметры функций */
+.highlight .na {
+    color: #c9d1d9;
+}

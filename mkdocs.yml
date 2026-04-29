@@ -1,0 +1,58 @@
+site_name: aiopayme
+site_url: https://aiopayme.github.io
+site_description: Async Python library for Payme integration
+site_author: aiopayme
+
+repo_name: aiopayme/aiopayme
+repo_url: https://github.com/aiopayme/aiopayme
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Installation: getting-started/installation.md
+    - Quick Start: getting-started/quickstart.md
+  - Guide:
+    - Dispatcher & Router: guide/dispatcher.md
+    - Webhooks: guide/webhooks.md
+    - Contexts: guide/contexts.md
+    - Dependencies: guide/dependencies.md
+  - Reference:
+    - Errors: reference/errors.md
+    - generate_pay_link: reference/pay-link.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  
+extra_css:
+  - stylesheets/extra.css
